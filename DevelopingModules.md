@@ -33,7 +33,7 @@ The run method contains the code for the task that the module is meant to carry 
 
     run(self, frmwk)
 
-***Deprecation Notice:*** Revisions prior to [r29](https://code.google.com/p/termineter/source/detail?r=a20b6a9f9ce1cacf1b5bf63e4059eebe2f92c0dc) also passed a list containing arguments to the module and has since been removed.
+***Deprecation Notice:*** Revisions prior to [r29](https://github.com/securestate/termineter/commit/874da93ee97ffefd7cc278965d72c5b0155c721b) also passed a list containing arguments to the module and has since been removed.
 
 ###Connecting to the Meter
 
