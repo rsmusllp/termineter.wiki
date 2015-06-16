@@ -10,7 +10,7 @@ Below is a summary of the basic steps to get started with Termineter after the e
 
 1. Connect the optical probe to the smart meter and start Termineter
 2. Configure the connection options. On Windows, this would be something like COM1 and on Linux something like
-   /dev/ttyS0. Check Configuring the Connection for more details.
+   <tt>/dev/ttyS0</tt>. Check Configuring the Connection for more details.
 3. Use the connect command, this will also check that the meter is responding.
 
 ###Configuring the Environment
@@ -24,7 +24,7 @@ Basic Requirements
 
 ***Running the install.sh script is optional.*** Termineter can be run using Python out of the source directory.
 
-On Linux some USB optical probes use an FTDI chip to provide a serial connection and may not immediately show up in <tt>/dev/</tt>. To remedy this use the <tt>lsusb</tt> command and search for a line saying "Future Technology Devices International" and next to it should be two hexadecimal strings separated by a colon. The first half is the Vendor ID and the second half is the Product ID as they need to be passed to the <tt>modpobe</tt> command. Proceed to use the modprobe command to load the ftdi-sio drivers with the appropriate vendor and product options.
+On Linux some USB optical probes use an FTDI chip to provide a serial connection and may not immediately show up in <tt>/dev/</tt>. To remedy this use the <tt>lsusb</tt> command and search for a line saying "Future Technology Devices International" and next to it should be two hexadecimal strings separated by a colon. The first half is the Vendor ID and the second half is the Product ID as they need to be passed to the <tt>modpobe</tt> command. Proceed to use the <tt>modprobe</tt> command to load the ftdi-sio drivers with the appropriate vendor and product options.
 
 Example:
 
@@ -46,7 +46,7 @@ Termineter can only be run from the source directory with Python, no installatio
 
 ###Configuring the Connection
 
-This option is passed into the PySerial library so any valid value for the "port" parameter can be used. If the PySerial library is new enough the serial_for_url function will be used which allows using RFC2217 serial bridge via a URL such as: rfc2217://192.168.90.128:
+This option is passed into the PySerial library so any valid value for the "port" parameter can be used. If the PySerial library is new enough the serial_for_url function will be used which allows using RFC2217 serial bridge via a URL such as: <tt>rfc2217://192.168.90.128</tt>:
 
 Other options for the connection can be viewed and set using the Framework-level "Advanced Options". These options include STOPBITS, BYTESIZE, and BAUDRATE.
 
@@ -60,4 +60,4 @@ Some options in modules have a "USEHEX" option, this means that the correspondin
 
 Like with Metasploit, a resource file can be executed automatically every time the framework starts. This can be helpful to avoid having to manually configure the connection options each time Termineter starts. The user simply needs to place each command that they would like to run on a new line in the file.
 
-On Linux the file can placed in ~/.termineter/console.rc and it will automatically be run every time Termineter starts. Additionally a resource file can be explicitly loaded on start by using the -r/--rc-file options.
+On Linux the file can placed in <tt>~/.termineter/console.rc</tt> and it will automatically be run every time Termineter starts. Additionally a resource file can be explicitly loaded on start by using the <tt>-r/--rc-file</tt> options.
