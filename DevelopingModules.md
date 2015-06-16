@@ -23,15 +23,15 @@ In addition to these attributes which can be set, the module comes with two opti
 
 Furthermore it is import for compatibility that the arguments that are passed to the modules init method are passed into the parent class's init method. As such the first three lines of modules are:
 
->class Module(module_template):                     
->'    'def __init__(self, *args, **kwargs):               
->'           'module_template.__init__(self, *args, **kwargs)          
+    class Module(module_template):                     
+        def __init__(self, *args, **kwargs):               
+            module_template.__init__(self, *args, **kwargs)          
 
 #####run
 
 The run method contains the code for the task that the module is meant to carry out. In addition to the 'self' parameter that all class methods include the run method is passed the framework instance. The definition for the run method is:
 
->run(self, frmwk)
+    run(self, frmwk)
 
 ***Deprecation Notice:*** Revisions prior to [r29](https://code.google.com/p/termineter/source/detail?r=a20b6a9f9ce1cacf1b5bf63e4059eebe2f92c0dc) also passed a list containing arguments to the module and has since been removed.
 
