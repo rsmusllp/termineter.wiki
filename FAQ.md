@@ -14,4 +14,4 @@ Technically, yes if the tables can be accessed. The information would however be
 
 #####Something isn't working where can I get help fixing it?
 
-Please start termineter with logging set to debugging, use "-L DEBUG" when starting it from the command line. Then attempt to reproduce the problem and submit a ticket to the [issues tracker](https://code.google.com/p/termineter/issues/list).
+Please start termineter with logging set to debugging, use "-L DEBUG" when starting it from the command line. Then attempt to reproduce the problem and submit a ticket to the [issues tracker](https://github.com/securestate/termineter/issues).
