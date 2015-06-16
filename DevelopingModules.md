@@ -59,7 +59,7 @@ print_hexdump | Print binary data in formatted hex
 
 Modules also have a 'logger' attribute which can be referenced as <tt>self.logger</tt> which is a standard Python [logging.Logger](https://docs.python.org/2/library/logging.html) instance. This logger is suitable for printing any optional information to the user. The level of this logger is user configurable so not all messages will be shown to the user. Developers should use this logger object for any applicable debugging messages.
 
-***Deprecation Notice*** Revisions prior to [r30](https://code.google.com/p/termineter/source/detail?r=cb53fbc34b5570e3a158270d9fabf6929a58e2ce) used the framework get_module_logger method. Although some modules still use this, future modules will be developed using the logger attribute.
+***Deprecation Notice*** Revisions prior to [r30](https://github.com/securestate/termineter/commit/457c011ef5ab9ca0827c6ce173c369f60fb2786c) used the framework get_module_logger method. Although some modules still use this, future modules will be developed using the logger attribute.
 
 ###Tips
 
