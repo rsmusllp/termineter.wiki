@@ -23,9 +23,9 @@ In addition to these attributes which can be set, the module comes with two opti
 
 Furthermore it is import for compatibility that the arguments that are passed to the modules init method are passed into the parent class's init method. As such the first three lines of modules are:
 
->class Module(module_template):                     
->     def __init__(self, *args, **kwargs):               
->               module_template.__init__(self, *args, **kwargs)            
+><tt>class Module(module_template):</tt>                     
+><tt>     def __init__(self, *args, **kwargs):</tt>               
+><tt>            module_template.__init__(self, *args, **kwargs)</tt>          
 
 #####run
 
