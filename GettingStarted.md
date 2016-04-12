@@ -17,7 +17,7 @@ Below is a summary of the basic steps to get started with Termineter after the e
 
 Basic Requirements
 
-* [Python](https://www.python.org/) >=3.4
+* Recommend [Python](https://www.python.org/) >=3.4  ** Can work with Python 2.7 but must be specified **
 * [PySerial](http://pyserial.sourceforge.net/) >=2.3.1
 
 #####Linux
